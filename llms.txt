@@ -1,0 +1,30 @@
+# KeraFirm Pro Overview
+
+> Independent one-page overview of KeraFirm Pro, a topical nail care oil applied with a brush. Affiliate-supported; not the manufacturer or a retailer. Facts checked 5 December 2026.
+
+## Key facts
+- Topical oil, 30 ml per bottle, 4 brush-on applications per day.
+- Label lists almond oil; for external use only.
+- Sold on the vendor's website only, as far as we found.
+- Refunds within 60 days of delivery with every bottle returned.
+- A clinical trial of the finished product could not be found.
+- The vendor's sales page and bottle label give different ingredient lists.
+- Label lines (per serving): Isopropyl Palmitate; Undecylenic Acid USP 5%; Almond Oil (Prunus amygdalus dulcis); Flaxseed Oil (Linum usitatissimum); Tea Tree Essential Oil (Melaleuca alternifolia); Aloe Vera Leaf Extract (Aloe barbadensis); DL-Alpha Tocopherol Acetate Oil (Vitamin E); Lemongrass Oil (Cymbopogon citratus); Lavender Oil (Lavandula angustifolia)
+- Prices per order page: 2 Bottles — Basic $79/bottle, total $158 ($9.99 shipping), 6 Bottles — Best Value (3 + 3) $49/bottle, total $294 (FREE US shipping + 3 FREE bonuses), 3 Bottles — Most Popular (2 + 1) $69/bottle, total $207 (FREE US shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://website-kerafirmpro.vercel.app/): overview and product information
+- [Benefits](https://website-kerafirmpro.vercel.app/#benefits)
+- [How It Works](https://website-kerafirmpro.vercel.app/#how-it-works)
+- [Ingredients](https://website-kerafirmpro.vercel.app/#ingredients)
+- [Pricing](https://website-kerafirmpro.vercel.app/#pricing)
+- [FAQ](https://website-kerafirmpro.vercel.app/#faqs)
+- [Sources](https://website-kerafirmpro.vercel.app/#sources): educational resources
+- [Privacy Policy](https://website-kerafirmpro.vercel.app/privacy-policy/)
+- [Terms of Use](https://website-kerafirmpro.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://website-kerafirmpro.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://website-kerafirmpro.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://website-kerafirmpro.vercel.app/shipping-policy/)
+- [Refund Policy](https://website-kerafirmpro.vercel.app/refund-policy/)
